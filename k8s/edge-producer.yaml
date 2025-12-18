@@ -1,0 +1,20 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: edge-producer
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: edge-producer
+  template:
+    metadata:
+      labels:
+        app: edge-producer
+    spec:
+      containers:
+      - name: edge-producer
+        image: edge-producer:latest
+        env:
+        - name: NATS_SERVER
+          value: "nats://nats:4222"
