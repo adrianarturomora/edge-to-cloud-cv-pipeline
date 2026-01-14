@@ -3,7 +3,7 @@
 ## Overview
 I built a real-time event pipeline that simulates the flow of Computer Vision (CV) data from an edge device to a cloud processing service using Kubernetes, NATS messaging, Docker, and AWS ECS.
 
-The goal of this project was to replicate a production-grade architecture similar to what a Kubernetes / Integration Engineer might deploy at a company like Georgia-Pacific.
+The goal of this project was to replicate a production-grade architecture similar to what a Kubernetes / Integration Engineer might deploy.
 
 The pipeline consists of three main components:
 
